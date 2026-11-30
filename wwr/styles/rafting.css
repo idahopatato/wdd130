@@ -152,6 +152,8 @@ nav, section {
     grid-column: 1/6;
     grid-row: 1/2;
     color: var(--secondary-color);
+    background-color: var(--primary-color);
+    text-align: center;
 }
 
 .adventure figcaption {
@@ -315,6 +317,7 @@ input[type="radio"] {
 
 .info {
     text-align: center;
+    margin-top: 10px;
 }
 
 .info h1 {
