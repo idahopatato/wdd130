@@ -326,7 +326,6 @@ input[type="radio"] {
 }
 
 .indexgrid div {
-    column-span: 1;
     background-color: var(--primary-color);
     border-radius: .5rem;
     align-items: center;
@@ -361,8 +360,6 @@ input[type="radio"] {
 .newsletter form {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: auto;
-    justify-content: auto;
     gap: 1rem;
     margin-top: 1.5rem;
 }
@@ -501,7 +498,6 @@ input[type="radio"] {
 }
 
 .tripsgrid div {
-    column-span: 1;
     border-radius: .5rem;
     align-items: center;
     justify-content: center;
