@@ -80,13 +80,11 @@ nav, section {
     background-color: var(--primary-color);
     bottom: 10px;
     color: var(--secondary-color);
-    vertical-align: middle;
 }
 
 .hero .herowords img {
     float: right;
     width: 125px;
-    vertical-align: middle;
     margin: 10px;
 }
 
