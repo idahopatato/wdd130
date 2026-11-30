@@ -66,7 +66,7 @@ nav, section {
     margin: 16px 0 16px 0;
 }
 
-article, .history p {
+.herowords, .history p {
     margin: 16px;
     padding: 8px;
 }
@@ -75,7 +75,7 @@ article, .history p {
     position: relative;
 }
 
-.hero article {
+.hero .herowords {
     position: absolute;
     background-color: var(--primary-color);
     bottom: 10px;
@@ -83,7 +83,7 @@ article, .history p {
     vertical-align: middle;
 }
 
-.hero article img {
+.hero .herowords img {
     float: right;
     width: 125px;
     vertical-align: middle;
