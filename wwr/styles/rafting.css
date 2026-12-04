@@ -442,7 +442,7 @@ input[type="radio"] {
 .indexgrid .hblock {
     background-image:
         linear-gradient(rgba(150, 133, 190, 0.4), rgba(150, 133, 190, 0.4)),
-
+    ;
     background-size: 190%;
     background-position: center;
 }
